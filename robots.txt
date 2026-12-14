@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /admin.html
-Sitemap: https://dahira-khadaikhoul-fadaili.netlify.app/sitemap.xml
+Sitemap: https://keurserignetoubafano.it/sitemap.xml

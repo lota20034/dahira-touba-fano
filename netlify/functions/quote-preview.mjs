@@ -1,4 +1,4 @@
-// Link breve di una citazione: https://dahira-khadaikhoul-fadaili.netlify.app/q/<id>
+// Link breve di una citazione: https://keurserignetoubafano.it/q/<id>
 // - WhatsApp, Instagram, Telegram e Facebook leggono qui titolo, testo e immagine dell'anteprima
 // - chi apre il link viene portato subito alla pagina citazione.html?id=<id> (scegli le frasi e condividi)
 // L'immagine dell'anteprima la prepara il pannello admin quando salvi la citazione (gallery/citazioni/<id>.jpg).

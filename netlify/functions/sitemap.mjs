@@ -1,5 +1,5 @@
 // Sitemap per Google, sempre aggiornata: aggiunge da sola ogni evento creato nel pannello.
-const SITE = 'https://dahira-khadaikhoul-fadaili.netlify.app';
+const SITE = 'https://keurserignetoubafano.it';
 const SUPABASE_URL = 'https://elgzwgudzwqrrzygfpkp.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_5rREEvJSaB4fLXNLSabFPQ_ooWsJEWH';
 const PAGES = [

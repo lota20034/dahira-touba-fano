@@ -76,7 +76,7 @@ D.quoteImage = function (q, fmt, iso, opts) {
     x.fillText('Dahira Touba Fano', cx, H - (st ? 200 : 118));
     x.fillStyle = th.sub; x.font = '400 22px Inter, sans-serif';
     x.fillText('Keur Serigne Touba Fano · Khadaikhoul Fadha-il', cx, H - (st ? 162 : 84));
-    if (st) { x.font = '600 22px Inter, sans-serif'; x.fillStyle = th.label; x.fillText('dahira-khadaikhoul-fadaili.netlify.app', cx, H - 110); }
+    if (st) { x.font = '600 22px Inter, sans-serif'; x.fillStyle = th.label; x.fillText('keurserignetoubafano.it', cx, H - 110); }
     return new Promise(function (ok) { c.toBlob(function (b) { ok(b); }, 'image/jpeg', 0.92); });
   });
 };

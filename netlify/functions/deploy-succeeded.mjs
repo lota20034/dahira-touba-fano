@@ -1,7 +1,7 @@
 // Dopo ogni pubblicazione avvisa Bing, DuckDuckGo, Yandex e gli altri motori IndexNow
 // che le pagine del sito sono cambiate, così le rileggono presto.
 // (Google non usa IndexNow: per Google c'è la sitemap in Search Console.)
-const SITE = 'https://dahira-khadaikhoul-fadaili.netlify.app';
+const SITE = 'https://keurserignetoubafano.it';
 const KEY = '91651b22000883e8e962ed768f41b9a0';
 const PAGES = ['/', '/chisiamo.html', '/commissioni.html', '/eventi.html', '/galleria.html', '/citazioni.html', '/social.html', '/contatti.html'];
 
